@@ -1,0 +1,24 @@
+# MATLAB
+*.asv
+*.m~
+*.mlx~
+*.autosave
+*.bak
+*.mex*
+*.mlappinstall
+*.mltbx
+slprj/
+sccprj/
+codegen/
+*.slxc
+
+# OS files
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
